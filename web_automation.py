@@ -137,6 +137,12 @@ if __name__ == "__main__":
         ## ボタンをクリックする例。
         '''
         driver.find_element(By.XPATH, r'//*[@id="wpcf7-f1678-p1679-o1"]/form/p[5]/input').click()
+
+        # 明示的な待機（新しい要素が出現するまで待つ） コード例だけ。動作はしない
+        WebDriverWait(driver, TIMEOUT_SECONDS).until(
+            # 成功メッセージ要素がDOMに存在し、表示されるまで待つ
+            EC.presence_of_element_located((By.ID, SUCCESS_ELEMENT_ID))
+        )
         '''
 
         # サーバーアクセスの負荷軽減
