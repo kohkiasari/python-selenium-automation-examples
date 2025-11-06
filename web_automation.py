@@ -1,8 +1,8 @@
-import sys # システム関連の標準ライブラリ
+import sys 
 
 # 環境変数を読み込むためのライブラリ
 from dotenv import load_dotenv
-import os # 環境変数にアクセスするための標準ライブラリ
+import os 
 
 # selenium関連ライブラリ
 from selenium import webdriver
